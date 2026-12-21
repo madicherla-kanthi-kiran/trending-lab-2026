@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trending-lab"
+version = "0.1.0"
+description = "Six tested, stdlib-only mini-systems: tool calling, RAG evaluation, vision profiling, K8s scanning, data drift, quantum-classical hybrid"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
