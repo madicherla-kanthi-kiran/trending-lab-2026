@@ -65,7 +65,7 @@ to get numbers for your own machine; timings vary by hardware and load.
 | K8s scan of `examples/risky-deployment.yaml` | risk score 89/100, 8 findings, 0.0385 ms per scan |
 | Data quality (5000 rows, 3 columns, with drift check) | 68.051 ms, quality score 100.0, gate passed |
 | Variational hybrid search (2 qubits) | expectation -1.5 in 0.5815 ms, matched brute-force optimum |
-| Test suite | 19 tests, all passing |
+| Test suite | 25 tests, all passing |
 
 The RAG benchmark uses synthetic documents with a unique marker per
 document, so it is a correctness/latency sanity check, not evidence of
@@ -106,3 +106,8 @@ pure-Python per-pixel loops: latency grows roughly with pixel count and
   a gate can fail a pipeline for a stated reason.
 - A variational loop is only trustworthy when checked against an exact
   classical answer on a problem small enough to enumerate.
+
+## Zero-cost mode
+
+Result caching, bundled offline sample datasets, and an offline-mode
+flag — see [docs/FREE_TIER.md](docs/FREE_TIER.md).

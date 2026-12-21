@@ -7,5 +7,6 @@ __all__ = [
     "k8s_scanner",
     "data_quality",
     "quantum_hybrid",
+    "free_tier",
 ]
 __version__ = "0.1.0"
