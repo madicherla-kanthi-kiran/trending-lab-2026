@@ -1,5 +1,6 @@
 # Trending Lab 2026
 
+[![CI](https://github.com/madicherla-kanthi-kiran/trending-lab-2026/actions/workflows/ci.yml/badge.svg)](https://github.com/madicherla-kanthi-kiran/trending-lab-2026/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 Six small, tested mini-systems covering tool-calling agents, retrieval
 evaluation, edge vision profiling, Kubernetes manifest scanning, data
 quality/drift, and a quantum-classical hybrid loop. Everything runs on
